@@ -34,3 +34,7 @@ The live site is the Netlify project `secret-billionaire`. Connect this reposito
 - `DELETE /api/leaderboard?id=<player id>` – removes your entry
 
 Each player writes only their own entry, keyed by a hash of their private id. Scores that are impossible for the player's game day are rejected, and requests are rate-limited per IP.
+
+## Licence
+
+Released under the [MIT License](LICENSE): anyone may use, copy, modify and share the code, as long as the copyright notice is kept.
